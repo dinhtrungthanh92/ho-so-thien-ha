@@ -149,6 +149,34 @@ def write(path, content):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(content)
 
+# ── YouTube video embeds (kỳ 1→10, chuyên đề 1) ─────────────
+# Cập nhật video mới cho các kỳ sau tại đây (videoId lấy từ kênh youtube.com/@hosothienha)
+YT_EMBEDS = {
+    1:  ('OddelvNlhtU', 'Lăng Kính Lyra: Vũ Trụ Khai Mở Và Nguồn Gốc Loài Người | Hồ Sơ Thiên Hà Kỳ 1'),
+    2:  ('zg_X-fvW9n4', 'Liên Minh Paa-Taal: Ai Thiết Kế Nên Con Người? | Hồ Sơ Thiên Hà Kỳ 2'),
+    3:  ('gzZsjLzpLjI', 'Hệ Sao Man (Kepler-62): Nôi Tổ Tiên Của Loài Người | Hồ Sơ Thiên Hà Kỳ 3'),
+    4:  ('0Q7Ng3CD3r0', '4 Chủng Tộc Người Nguyên Thủy Ahel, Noor, Taal, Laan & Ladrakh | Hồ Sơ Thiên Hà Kỳ 4'),
+    5:  ('PaxBxHZr6_w', 'Ngôn Ngữ Taami & Kỷ Nguyên Vàng 40 Triệu Năm Không Chiến Tranh | Hồ Sơ Thiên Hà Kỳ 5'),
+    6:  ('eCDnNudz5Oo', 'Nhánh Văn Minh Vega & Những Vị Thần Da Xanh | Hồ Sơ Thiên Hà Kỳ 6'),
+    7:  ('fs-BAD7VQGk', 'Thảm Họa Apex & Nguồn Gốc Người Xám Zeta Reticuli | Hồ Sơ Thiên Hà Kỳ 7'),
+    8:  ('Wax9igGWMuY', 'Cổng Sao Tinh Vân Ring & Đế Chế Bò Sát Ciakahrr | Hồ Sơ Thiên Hà Kỳ 8'),
+    9:  ('kFP2PqHfDzs', 'Chiến Tranh Lyra & Hiệp Ước Cứu Dân Của Hoàng Gia Taal | Hồ Sơ Thiên Hà Kỳ 9'),
+    10: ('cqFQt8De-Qs', 'Cuộc Đại Di Cư Rời Nôi Lyra: Pleiades, Sirius, Orion & Trái Đất | Hồ Sơ Thiên Hà Kỳ 10'),
+}
+
+def video_embed_html(ky, title):
+    if ky not in YT_EMBEDS:
+        return ''
+    vid, vtitle = YT_EMBEDS[ky]
+    vt = html.escape(vtitle or title, quote=True)
+    return ('<section class="video-embed">'
+            '<p class="video-embed-label">▶ Xem video kỳ này</p>'
+            f'<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" '
+            f'title="{vt}" loading="lazy" frameborder="0" '
+            f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+            f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            '</section>')
+
 shutil.rmtree(os.path.join(OUT, 'ky'), ignore_errors=True)
 shutil.rmtree(os.path.join(OUT, 'series'), ignore_errors=True)
 
@@ -294,6 +322,7 @@ for r in arts:
     <h1>{esc(r['title'])}</h1>
     <p class="meta">{r['nwords']:,} từ · {len(imgs)} hình</p>
   </header>
+  {video_embed_html(r['ky'], r['title'])}
   {figs_head}
   <div class="prose">
 {body_html}
