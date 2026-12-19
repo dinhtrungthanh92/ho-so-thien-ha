@@ -312,3 +312,10 @@ h1.page{font-size:clamp(36px,6vw,64px);letter-spacing:-.03em;font-weight:800;lin
   html{scroll-behavior:auto}
 }
 @media(max-width:760px){.block{padding-top:44px;padding-bottom:44px}h2.sec{font-size:30px}}
+
+/* Phim tài liệu trên trang chủ */
+.film .video-frame{border-radius:18px;box-shadow:0 30px 80px -30px rgba(120,90,255,.55),0 0 0 1px rgba(255,255,255,.08)}
+.film .sub{max-width:720px}
+.film .video-embed-alt a{color:#aab3d6}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
