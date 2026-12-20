@@ -359,12 +359,12 @@ about = f'''<div class="wrap block prose-page">
 <p>Qua nhiều năm nghiên cứu và tổng hợp, anh đã đọc, đối chiếu và hệ thống hóa hàng trăm nguồn tài liệu rời rạc — hồ sơ giải mật, văn bản cổ, truyền tin thiên hà, tài liệu nghiên cứu tâm thức — rồi ghép chúng thành một dòng thời gian có đầu có cuối, viết lại bằng tiếng Việt mạch lạc, bổ sung sơ đồ minh họa cho từng kỳ, và đưa lên web để bất kỳ ai cũng đọc được miễn phí.</p>
 <p>Mục tiêu không phải thuyết phục người đọc tin vào một quan điểm, mà là trao cho họ một bản đồ đầy đủ để tự đối chiếu, tự kiểm chứng và tự đặt câu hỏi.</p>
 <p>Liên hệ, góp ý hoặc báo lỗi nội dung: <a href="mailto:dinhtrungthanh92@gmail.com">dinhtrungthanh92@gmail.com</a></p>
-<p>Thảo luận cùng cộng đồng: <a href="https://www.facebook.com/groups/hosothienha" target="_blank" rel="noopener">Nhóm Facebook: Hồ Sơ Thiên Hà</a></p>
+<p>Theo dõi và trò chuyện cùng cộng đồng: <a href="https://www.facebook.com/profile.php?id=61596818649862" target="_blank" rel="noopener">Trang Facebook: Hồ Sơ Thiên Hà</a></p>
 <h2>Về thư viện</h2>
 <p><strong>Hồ Sơ Thiên Hà</strong> là một thư viện chuyên đề trực tuyến, chia sẻ miễn phí các nội dung về lịch sử thiên hà, di sản di truyền của loài người, các nền văn minh cổ đại và những phương pháp mở rộng nhận thức — được biên soạn thành 10 chuyên đề với {len(arts)} kỳ, sắp xếp theo một dòng thời gian liền mạch.</p>
 <h2>Cách đọc</h2>
 <p>Nếu là lần đầu, hãy bắt đầu từ <a href="../series/s1/">Chuyên đề 1 — Tiền Sử Thiên Hà</a> và đọc tuần tự tới <a href="../series/s10/">Chuyên đề 10 — Lịch Sử Bị Che Giấu & Nền Văn Minh Cổ Đại</a>. Mỗi kỳ trung bình khoảng 1.650 từ, đọc chừng 7–10 phút, được thiết kế để đọc độc lập nhưng ăn khớp với mạch chung.</p>
-<p>Tham gia <a href="https://www.facebook.com/groups/hosothienha" target="_blank" rel="noopener">nhóm thảo luận</a> để hỏi đáp, chia sẻ ý kiến và kết bạn đồng đường!</p>
+<p>Theo dõi <a href="https://www.facebook.com/profile.php?id=61596818649862" target="_blank" rel="noopener">Trang Facebook Hồ Sơ Thiên Hà</a> để hỏi đáp, chia sẻ ý kiến và kết bạn đồng đường!</p>
 <h2>Chính sách nội dung</h2>
 <p>Toàn bộ nội dung được chia sẻ miễn phí cho mục đích nghiên cứu, tham khảo và mở rộng nhận thức. Đây là tài liệu tổng hợp từ nhiều nguồn công khai, không phải công bố của một tổ chức khoa học chính thống. Người đọc nên giữ tinh thần phản biện, đối chiếu và tự kiểm chứng — đó cũng chính là tinh thần mà bộ hồ sơ muốn truyền tải.</p>
 <h2>Nội dung</h2>
